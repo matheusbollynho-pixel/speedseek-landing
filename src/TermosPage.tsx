@@ -13,7 +13,7 @@ export default function TermosPage() {
         </a>
 
         <h1 style={{ fontSize: 'clamp(28px,4vw,40px)', fontWeight: 900, marginBottom: 8 }}>Termos de Uso</h1>
-        <p style={{ color: MUTED, fontSize: 13, marginBottom: 48 }}>Última atualização: abril de 2026</p>
+        <p style={{ color: MUTED, fontSize: 13, marginBottom: 48 }}>Última atualização: dezembro de 2026</p>
 
         {[
           {
@@ -42,7 +42,7 @@ export default function TermosPage() {
           },
           {
             titulo: '7. Das responsabilidades do SpeedSeek OS',
-            texto: `O SpeedSeek OS se compromete a:\n• Manter a plataforma disponível com meta de uptime de 99% ao mês (excluindo janelas de manutenção programada);\n• Realizar backups automáticos diários dos dados;\n• Notificar o Usuário com antecedência mínima de 2 horas em caso de manutenção programada;\n• Não comercializar ou compartilhar os dados dos Usuários com terceiros, exceto quando exigido por lei.\n\nEm caso de indisponibilidade superior a 24 horas consecutivas por falha exclusiva do SpeedSeek OS, o Usuário poderá solicitar crédito proporcional na próxima mensalidade.\n\nO SpeedSeek OS não se responsabiliza por perdas decorrentes de falhas de conexão à internet do Usuário, uso indevido da plataforma ou por atos de terceiros fora do controle da plataforma.`,
+            texto: `O SpeedSeek OS se compromete a:\n• Manter a plataforma disponível com meta de uptime de 99% ao mês (excluindo janelas de manutenção programada);\n• Realizar backups automáticos diários dos dados;\n• Notificar o Usuário com antecedência mínima de 2 horas em caso de manutenção programada;\n• Não comercializar ou compartilhar os dados dos Usuários com terceiros, exceto quando exigido por lei.\n\nCódigos fiscais compartilhados: o código NCM e a unidade que o Usuário confere para um item na nota fiscal podem ser usados, sem identificação, para sugerir o código a outras lojas da plataforma. A sugestão só aparece quando duas ou mais lojas conferiram o mesmo código. Nunca são mostrados a outras lojas o nome da loja, a descrição digitada, preços, clientes ou qualquer outro dado do Usuário. A sugestão não substitui a conferência: cada loja confere os dados antes de emitir a nota.\n\nEm caso de indisponibilidade superior a 24 horas consecutivas por falha exclusiva do SpeedSeek OS, o Usuário poderá solicitar crédito proporcional na próxima mensalidade.\n\nO SpeedSeek OS não se responsabiliza por perdas decorrentes de falhas de conexão à internet do Usuário, uso indevido da plataforma ou por atos de terceiros fora do controle da plataforma.`,
           },
           {
             titulo: '8. Da propriedade intelectual',

@@ -13,7 +13,7 @@ export default function PrivacidadePage() {
         </a>
 
         <h1 style={{ fontSize: 'clamp(28px,4vw,40px)', fontWeight: 900, marginBottom: 8 }}>Política de Privacidade</h1>
-        <p style={{ color: MUTED, fontSize: 13, marginBottom: 48 }}>Última atualização: abril de 2026</p>
+        <p style={{ color: MUTED, fontSize: 13, marginBottom: 48 }}>Última atualização: dezembro de 2026</p>
 
         {[
           {
@@ -34,7 +34,7 @@ export default function PrivacidadePage() {
           },
           {
             titulo: '5. Compartilhamento de dados',
-            texto: `Não vendemos nem alugamos seus dados. Podemos compartilhar com:\n• Supabase: infraestrutura de banco de dados e autenticação (dados armazenados em servidores seguros);\n• Asaas: processamento de pagamentos e cobranças recorrentes;\n• UazAPI: envio de mensagens via WhatsApp (somente para as automações ativas na sua conta);\n• Anthropic: processamento de mensagens pela IA de atendimento (somente conteúdo das mensagens para geração de respostas);\n• Autoridades competentes: quando exigido por lei ou decisão judicial.`,
+            texto: `Não vendemos nem alugamos seus dados. Podemos compartilhar com:\n• Supabase: infraestrutura de banco de dados e autenticação (dados armazenados em servidores seguros);\n• Asaas: processamento de pagamentos e cobranças recorrentes;\n• UazAPI: envio de mensagens via WhatsApp (somente para as automações ativas na sua conta);\n• Anthropic: processamento de mensagens pela IA de atendimento (somente conteúdo das mensagens para geração de respostas);\n• Outras lojas da plataforma: somente o código fiscal (NCM) e a unidade que sua loja conferiu para um item, sem identificação, como sugestão quando duas ou mais lojas conferiram o mesmo código (nunca o nome da loja, a descrição digitada, preços ou clientes);\n• Autoridades competentes: quando exigido por lei ou decisão judicial.`,
           },
           {
             titulo: '6. Dados dos clientes finais da sua oficina',
