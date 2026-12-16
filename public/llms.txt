@@ -1,0 +1,94 @@
+# SpeedSeek OS
+
+> SpeedSeek OS (speedseekos.com.br) é um sistema de gestão para oficinas mecânicas e lojas de peças de moto e de carro: ordem de serviço, quadro da oficina, balcão/PDV, estoque, caixa, fiado, financeiro, nota fiscal, loja online e WhatsApp automático, com IAs que ajudam no atendimento, no estoque, no fiscal e no financeiro. Funciona no navegador do celular, tablet ou computador, sem instalar nada. Planos de R$ 79 a R$ 219 por mês, com 7 dias grátis sem cartão.
+
+Criado em Paulo Afonso-BA e usado no dia a dia da Bandara Motos, oficina e loja de peças do fundador. Atende oficinas de todo o Brasil, com suporte pelo WhatsApp.
+
+## Páginas principais
+
+- [Site do SpeedSeek OS](https://www.speedseekos.com.br/): visão geral, planos e perguntas frequentes
+- [Criar conta grátis](https://app.speedseekos.com.br/?cadastro=1): teste de 7 dias, sem cartão
+- [Falar com o fundador no WhatsApp](https://wa.me/5575988388629): demonstração, dúvidas e contratação
+
+## Planos
+
+Sem taxa de adesão. Cancela quando quiser.
+
+- **Básico — R$ 79/mês**: ordens de serviço ilimitadas, OS express, quadro da oficina, agenda, mecânicos, PDF da OS, histórico de clientes, até 2 usuários, suporte pelo WhatsApp.
+- **Profissional — R$ 149/mês**: tudo do Básico + usuários ilimitados, balcão/PDV, estoque, fluxo de caixa, relatórios, fiado, boletos e contas a pagar, pós-venda (lembretes de manutenção e aniversário), pesquisa de satisfação, encomendas e cotação de peças com fornecedores.
+- **Premium — R$ 219/mês**: tudo do Profissional + atendente com IA 24h no WhatsApp, IA de estoque, domínio próprio, logo personalizada, suporte prioritário e implantação acompanhada.
+
+Módulos com condições sob consulta: nota fiscal (NF-e, NFC-e e NFS-e), loja online de peças, cobrança online pelo Asaas e financeiro com IA.
+
+## O que o sistema faz
+
+### Oficina
+- Ordem de serviço com cliente, veículo, serviços, peças, checklist com fotos e assinatura digital do cliente na entrada e na entrega
+- Checklist próprio para moto e para carro; OS express para serviço rápido
+- Endereço do cliente pelo CEP, já pronto para a nota fiscal
+- Quadro da oficina em tempo real: etapa de cada OS, quem vai fazer, alertas de urgência e troca de etapa com um toque
+- Orçamento e OS em PDF enviados pelo WhatsApp com um clique
+- Aviso automático ao cliente quando o veículo fica pronto
+- Entregar e receber na mesma tela: recebe o que falta, lança no fiado e registra quem retirou
+- Agenda semanal com turnos e capacidade por dia; agendamento vira OS com um clique
+- Encomendas de peças para o cliente, acompanhadas até a chegada
+- Cotação de peças: envia a lista aos fornecedores por link e compara as respostas
+- Busca de cliente por nome, telefone, CPF ou placa
+
+### Balcão e estoque
+- Balcão/PDV com venda numerada por loja, desconto e lançamento automático no caixa
+- Venda na loja ou online (Instagram/WhatsApp) separada nos relatórios
+- Estoque com entradas, saídas, movimentação por OS ou balcão, alerta de falta e estoque parado
+- Controle de validade, com atalho para montar promoção do que vai vencer
+- Almoxarifado separado da loja, com uso fracionado (litro, metro, quilo) nas OS
+- Preço especial por grupo de cliente (ex.: lojista), com validade, compra mínima e aviso pelo WhatsApp antes de vencer
+- IA de estoque: aponta o que está faltando e sugere o que repor com base no histórico
+
+### Financeiro
+- Fluxo de caixa com abertura e fechamento; resumo do dia ao fechar o caixa
+- Tela "A receber": o que cada cliente ainda deve, em OS e no fiado
+- Fiado com aprovação do dono, pagamento parcial e cobrança pelo WhatsApp
+- Boletos e contas a pagar com vencimento, recorrência, alertas, Pix e leitura de código de barras
+- Comissão de cada mecânico calculada sozinha
+- Relatórios: resumo, vendas, oficina, clientes, equipe, estoque, vencimentos e pagamentos
+- Resultado do mês (DRE), com IA que classifica as despesas
+- "Pergunte ao financeiro": o dono faz perguntas sobre vendas, despesas e lucro e a IA responde com os números da loja
+- Resumo financeiro diário ou semanal no horário que o dono escolher
+
+### Cobrança online (Asaas)
+- A oficina conecta a própria conta Asaas e cobra por Pix ou cartão, com parcelas com ou sem juros escolhidas pela loja
+- Contas separadas para serviços e para peças, sem misturar o dinheiro
+- Cobrança de fiado e de vendas do balcão pelo Asaas, com baixa automática quando o cliente paga
+
+### Nota fiscal
+- Emissão de NF-e, NFC-e e NFS-e (nota de serviço da OS) direto da venda ou da OS
+- Emissão automática por forma de pagamento e emissão em lote
+- IA fiscal sugere NCM, CEST e códigos de serviço só a partir das tabelas oficiais, com conferência antes de enviar
+- Check-up fiscal que aponta o que falta configurar e leva direto ao lugar de resolver
+- NF-e de devolução, nota do fiado quando o dinheiro entra e consulta automática à SEFAZ
+- PDF da nota enviado pelo WhatsApp; acesso próprio para o contador acompanhar as notas do mês
+
+### Loja online de peças
+- Site de venda com os produtos do estoque (categorias, subcategorias e fotos), banner de destaque e nome de exibição próprio
+- Conta do cliente com endereços; o cliente pode excluir a própria conta (LGPD)
+- Pagamento por Pix ou cartão pelo Asaas, com desconto no Pix
+- Frete Correios e Jadlog pelo Melhor Envio, entrega por bairro na cidade ou retirada na loja
+- Pedido do site aparece no balcão e vira nota fiscal (NFC-e na retirada, NF-e na entrega)
+
+### Clientes e WhatsApp
+- Confirmação de agendamento, lembrete do dia anterior, aviso de OS pronta e follow-up do balcão
+- Lembrete de manutenção por palavra-chave (troca de óleo, corrente, filtro) e mensagem de aniversário
+- Pesquisa de satisfação depois de cada serviço, com painel de notas e alerta de cliente insatisfeito
+- Mensagens enviadas aos poucos, em horário comercial, para proteger o número da oficina
+- Atendente com IA no WhatsApp (Premium): agenda horários, informa o status do veículo, consulta estoque e responde dúvidas 24h, sem inventar informação da loja
+- Central de IAs: liga e desliga cada IA da loja e mostra o gasto do mês
+
+### Equipe e acesso
+- Convite de colaboradores com permissões: restringe caixa, relatórios e pagamentos por pessoa
+- Configurações sensíveis (loja, cobrança, comissões) só o dono altera
+- Cadastro de mecânicos e relatório por mecânico
+
+## Optional
+
+- [Termos de uso](https://www.speedseekos.com.br/termos)
+- [Política de privacidade](https://www.speedseekos.com.br/privacidade)
