@@ -58,7 +58,7 @@ export default function TermosPage() {
           },
           {
             titulo: '11. Do contato',
-            texto: `Para dúvidas, cancelamentos ou suporte:\n📧 speedseekos@gmail.com\n📱 WhatsApp: (75) 98239-6239\n🌐 speedseekos.com.br`,
+            texto: `Para dúvidas, cancelamentos ou suporte:\n📧 speedseekos@gmail.com\n📱 WhatsApp: (75) 98838-8629\n🌐 speedseekos.com.br`,
           },
         ].map(({ titulo, texto }) => (
           <div key={titulo} style={{ marginBottom: 40, borderBottom: `1px solid ${BORDER}`, paddingBottom: 32 }}>

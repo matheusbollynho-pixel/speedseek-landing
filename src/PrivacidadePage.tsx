@@ -58,7 +58,7 @@ export default function PrivacidadePage() {
           },
           {
             titulo: '11. Contato com o encarregado (DPO)',
-            texto: `Responsável pela proteção de dados:\nMatheus da Silva Alves\n📧 speedseekos@gmail.com\n📱 (75) 98239-6239`,
+            texto: `Responsável pela proteção de dados:\nMatheus da Silva Alves\n📧 speedseekos@gmail.com\n📱 (75) 98838-8629`,
           },
           {
             titulo: '12. Alterações nesta política',

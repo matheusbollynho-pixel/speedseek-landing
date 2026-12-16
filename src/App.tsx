@@ -8,14 +8,14 @@ import {
 } from 'lucide-react'
 import './index.css'
 
-const WA = 'https://wa.me/557582396239?text=Ol%C3%A1!%20Tenho%20interesse%20no%20SpeedSeek%20OS'
-const WA_DEMO = 'https://wa.me/557582396239?text=Ol%C3%A1!%20Gostaria%20de%20ver%20uma%20demonstra%C3%A7%C3%A3o%20do%20SpeedSeek%20OS'
+const WA = 'https://wa.me/5575988388629?text=Ol%C3%A1!%20Tenho%20interesse%20no%20SpeedSeek%20OS'
+const WA_DEMO = 'https://wa.me/5575988388629?text=Ol%C3%A1!%20Gostaria%20de%20ver%20uma%20demonstra%C3%A7%C3%A3o%20do%20SpeedSeek%20OS'
 const APP_URL = 'https://app.speedseekos.com.br/?cadastro=1'
 const waPlano = (plano: string) => {
   if (plano === 'Básico') return 'https://www.asaas.com/c/vz4xmubsyo6qjny1'
   if (plano === 'Profissional') return 'https://www.asaas.com/c/8swycr4f636vo1za'
   if (plano === 'Premium') return 'https://www.asaas.com/c/qocck5e1633zxrpl'
-  return `https://wa.me/557582396239?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20${encodeURIComponent(plano)}%20do%20SpeedSeek%20OS`
+  return `https://wa.me/5575988388629?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20${encodeURIComponent(plano)}%20do%20SpeedSeek%20OS`
 }
 const R = '#E3000F'
 const BG = '#0d0f18'
